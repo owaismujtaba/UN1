@@ -1,0 +1,579 @@
+01:25:01 - INFO - Starting DeleteQueriesBot execution...
+01:25:02 - INFO - Setting up global popup handler for World Bank feedback modal.
+01:25:02 - INFO - [LOGIN] Attempt 1/3: Navigating to https://wits.worldbank.org/WITS/WITS/Restricted/Login.aspx...
+01:25:03 - INFO - [LOGIN] Entering credentials...
+01:25:03 - INFO - [LOGIN] Clicking login...
+01:25:04 - INFO - [LOGIN] Login successful.
+01:25:04 - INFO - [SCAN] Scanning for queries to delete...
+01:25:04 - INFO - Navigating to Results > Download and View Results...
+01:25:07 - INFO - 
+========================================
+01:25:07 - INFO - [PAGE] Processing Results Page 1
+01:25:07 - INFO - ========================================
+01:25:07 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:07 - INFO -    [ACTION] Deleting query ID: 2818894...
+01:25:07 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:09 - INFO -    [DONE] Deleted 2818894.
+01:25:09 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:09 - INFO -    [ACTION] Deleting query ID: 2818893...
+01:25:09 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:11 - INFO -    [DONE] Deleted 2818893.
+01:25:11 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:11 - INFO -    [ACTION] Deleting query ID: 2818892...
+01:25:11 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:13 - INFO -    [DONE] Deleted 2818892.
+01:25:13 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:13 - INFO -    [ACTION] Deleting query ID: 2818891...
+01:25:13 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:15 - INFO -    [DONE] Deleted 2818891.
+01:25:15 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:15 - INFO -    [ACTION] Deleting query ID: 2818890...
+01:25:15 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:17 - INFO -    [DONE] Deleted 2818890.
+01:25:17 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:17 - INFO -    [ACTION] Deleting query ID: 2818889...
+01:25:17 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:19 - INFO -    [DONE] Deleted 2818889.
+01:25:19 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:19 - INFO -    [ACTION] Deleting query ID: 2818888...
+01:25:19 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:21 - INFO -    [DONE] Deleted 2818888.
+01:25:21 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:21 - INFO -    [ACTION] Deleting query ID: 2818887...
+01:25:21 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:23 - INFO -    [DONE] Deleted 2818887.
+01:25:23 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:23 - INFO -    [ACTION] Deleting query ID: 2818886...
+01:25:23 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:25 - INFO -    [DONE] Deleted 2818886.
+01:25:25 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:25 - INFO -    [ACTION] Deleting query ID: 2818885...
+01:25:25 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:27 - INFO -    [DONE] Deleted 2818885.
+01:25:27 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:27 - INFO -    [ACTION] Deleting query ID: 2818884...
+01:25:27 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:29 - INFO -    [DONE] Deleted 2818884.
+01:25:29 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:29 - INFO -    [ACTION] Deleting query ID: 2818883...
+01:25:30 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:32 - INFO -    [DONE] Deleted 2818883.
+01:25:32 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:32 - INFO -    [ACTION] Deleting query ID: 2818882...
+01:25:32 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:34 - INFO -    [DONE] Deleted 2818882.
+01:25:34 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:34 - INFO -    [ACTION] Deleting query ID: 2818693...
+01:25:34 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:36 - INFO -    [DONE] Deleted 2818693.
+01:25:36 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:36 - INFO -    [ACTION] Deleting query ID: 2818692...
+01:25:36 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:38 - INFO -    [DONE] Deleted 2818692.
+01:25:38 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:38 - INFO -    [ACTION] Deleting query ID: 2818690...
+01:25:38 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:40 - INFO -    [DONE] Deleted 2818690.
+01:25:40 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:40 - INFO -    [ACTION] Deleting query ID: 2818689...
+01:25:40 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:42 - INFO -    [DONE] Deleted 2818689.
+01:25:42 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:42 - INFO -    [ACTION] Deleting query ID: 2818688...
+01:25:42 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:44 - INFO -    [DONE] Deleted 2818688.
+01:25:44 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:44 - INFO -    [ACTION] Deleting query ID: 2818687...
+01:25:44 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:46 - INFO -    [DONE] Deleted 2818687.
+01:25:46 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:46 - INFO -    [ACTION] Deleting query ID: 2818686...
+01:25:46 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:48 - INFO -    [DONE] Deleted 2818686.
+01:25:48 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:48 - INFO -    [ACTION] Deleting query ID: 2818218...
+01:25:48 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:50 - INFO -    [DONE] Deleted 2818218.
+01:25:50 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:50 - INFO -    [ACTION] Deleting query ID: 2818217...
+01:25:50 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:52 - INFO -    [DONE] Deleted 2818217.
+01:25:52 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:52 - INFO -    [ACTION] Deleting query ID: 2818215...
+01:25:52 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:54 - INFO -    [DONE] Deleted 2818215.
+01:25:54 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:54 - INFO -    [ACTION] Deleting query ID: 2818214...
+01:25:54 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:56 - INFO -    [DONE] Deleted 2818214.
+01:25:56 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:56 - INFO -    [ACTION] Deleting query ID: 2818213...
+01:25:56 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:25:58 - INFO -    [DONE] Deleted 2818213.
+01:25:58 - INFO - [DELETE] Found 20 items to delete on this page.
+01:25:58 - INFO -    [ACTION] Deleting query ID: 2818212...
+01:25:58 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:00 - INFO -    [DONE] Deleted 2818212.
+01:26:00 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:00 - INFO -    [ACTION] Deleting query ID: 2818210...
+01:26:00 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:02 - INFO -    [DONE] Deleted 2818210.
+01:26:02 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:02 - INFO -    [ACTION] Deleting query ID: 2818209...
+01:26:02 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:04 - INFO -    [DONE] Deleted 2818209.
+01:26:04 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:04 - INFO -    [ACTION] Deleting query ID: 2818208...
+01:26:04 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:06 - INFO -    [DONE] Deleted 2818208.
+01:26:06 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:06 - INFO -    [ACTION] Deleting query ID: 2818207...
+01:26:06 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:08 - INFO -    [DONE] Deleted 2818207.
+01:26:08 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:08 - INFO -    [ACTION] Deleting query ID: 2818206...
+01:26:08 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:10 - INFO -    [DONE] Deleted 2818206.
+01:26:10 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:10 - INFO -    [ACTION] Deleting query ID: 2818205...
+01:26:11 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:13 - INFO -    [DONE] Deleted 2818205.
+01:26:13 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:13 - INFO -    [ACTION] Deleting query ID: 2818203...
+01:26:13 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:15 - INFO -    [DONE] Deleted 2818203.
+01:26:15 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:15 - INFO -    [ACTION] Deleting query ID: 2818202...
+01:26:15 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:17 - INFO -    [DONE] Deleted 2818202.
+01:26:17 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:17 - INFO -    [ACTION] Deleting query ID: 2818201...
+01:26:17 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:19 - INFO -    [DONE] Deleted 2818201.
+01:26:19 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:19 - INFO -    [ACTION] Deleting query ID: 2818199...
+01:26:19 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:21 - INFO -    [DONE] Deleted 2818199.
+01:26:21 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:21 - INFO -    [ACTION] Deleting query ID: 2818198...
+01:26:21 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:23 - INFO -    [DONE] Deleted 2818198.
+01:26:23 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:23 - INFO -    [ACTION] Deleting query ID: 2818197...
+01:26:23 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:25 - INFO -    [DONE] Deleted 2818197.
+01:26:25 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:25 - INFO -    [ACTION] Deleting query ID: 2818196...
+01:26:25 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:27 - INFO -    [DONE] Deleted 2818196.
+01:26:27 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:27 - INFO -    [ACTION] Deleting query ID: 2818195...
+01:26:27 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:29 - INFO -    [DONE] Deleted 2818195.
+01:26:29 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:29 - INFO -    [ACTION] Deleting query ID: 2816549...
+01:26:29 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:31 - INFO -    [DONE] Deleted 2816549.
+01:26:31 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:31 - INFO -    [ACTION] Deleting query ID: 2816548...
+01:26:31 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:33 - INFO -    [DONE] Deleted 2816548.
+01:26:33 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:33 - INFO -    [ACTION] Deleting query ID: 2816547...
+01:26:33 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:35 - INFO -    [DONE] Deleted 2816547.
+01:26:35 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:35 - INFO -    [ACTION] Deleting query ID: 2816546...
+01:26:35 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:37 - INFO -    [DONE] Deleted 2816546.
+01:26:37 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:37 - INFO -    [ACTION] Deleting query ID: 2816545...
+01:26:37 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:39 - INFO -    [DONE] Deleted 2816545.
+01:26:39 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:39 - INFO -    [ACTION] Deleting query ID: 2816544...
+01:26:39 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:41 - INFO -    [DONE] Deleted 2816544.
+01:26:41 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:41 - INFO -    [ACTION] Deleting query ID: 2816543...
+01:26:41 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:43 - INFO -    [DONE] Deleted 2816543.
+01:26:43 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:43 - INFO -    [ACTION] Deleting query ID: 2816542...
+01:26:43 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:45 - INFO -    [DONE] Deleted 2816542.
+01:26:45 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:45 - INFO -    [ACTION] Deleting query ID: 2816540...
+01:26:45 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:47 - INFO -    [DONE] Deleted 2816540.
+01:26:47 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:47 - INFO -    [ACTION] Deleting query ID: 2816539...
+01:26:47 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:49 - INFO -    [DONE] Deleted 2816539.
+01:26:49 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:49 - INFO -    [ACTION] Deleting query ID: 2816538...
+01:26:49 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:51 - INFO -    [DONE] Deleted 2816538.
+01:26:52 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:52 - INFO -    [ACTION] Deleting query ID: 2816537...
+01:26:52 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:54 - INFO -    [DONE] Deleted 2816537.
+01:26:54 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:54 - INFO -    [ACTION] Deleting query ID: 2816536...
+01:26:54 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:56 - INFO -    [DONE] Deleted 2816536.
+01:26:56 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:56 - INFO -    [ACTION] Deleting query ID: 2816535...
+01:26:56 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:26:58 - INFO -    [DONE] Deleted 2816535.
+01:26:58 - INFO - [DELETE] Found 20 items to delete on this page.
+01:26:58 - INFO -    [ACTION] Deleting query ID: 2816534...
+01:26:58 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:00 - INFO -    [DONE] Deleted 2816534.
+01:27:00 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:00 - INFO -    [ACTION] Deleting query ID: 2816527...
+01:27:00 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:02 - INFO -    [DONE] Deleted 2816527.
+01:27:02 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:02 - INFO -    [ACTION] Deleting query ID: 2816526...
+01:27:02 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:04 - INFO -    [DONE] Deleted 2816526.
+01:27:04 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:04 - INFO -    [ACTION] Deleting query ID: 2816525...
+01:27:04 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:06 - INFO -    [DONE] Deleted 2816525.
+01:27:06 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:06 - INFO -    [ACTION] Deleting query ID: 2816524...
+01:27:06 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:08 - INFO -    [DONE] Deleted 2816524.
+01:27:08 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:08 - INFO -    [ACTION] Deleting query ID: 2816523...
+01:27:08 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:10 - INFO -    [DONE] Deleted 2816523.
+01:27:10 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:10 - INFO -    [ACTION] Deleting query ID: 2816522...
+01:27:10 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:12 - INFO -    [DONE] Deleted 2816522.
+01:27:12 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:12 - INFO -    [ACTION] Deleting query ID: 2816521...
+01:27:12 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:14 - INFO -    [DONE] Deleted 2816521.
+01:27:14 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:14 - INFO -    [ACTION] Deleting query ID: 2816520...
+01:27:14 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:16 - INFO -    [DONE] Deleted 2816520.
+01:27:16 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:16 - INFO -    [ACTION] Deleting query ID: 2816519...
+01:27:16 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:18 - INFO -    [DONE] Deleted 2816519.
+01:27:18 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:18 - INFO -    [ACTION] Deleting query ID: 2816518...
+01:27:18 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:20 - INFO -    [DONE] Deleted 2816518.
+01:27:20 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:20 - INFO -    [ACTION] Deleting query ID: 2808103...
+01:27:20 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:22 - INFO -    [DONE] Deleted 2808103.
+01:27:22 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:22 - INFO -    [ACTION] Deleting query ID: 2808102...
+01:27:22 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:24 - INFO -    [DONE] Deleted 2808102.
+01:27:24 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:24 - INFO -    [ACTION] Deleting query ID: 2808101...
+01:27:24 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:26 - INFO -    [DONE] Deleted 2808101.
+01:27:26 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:26 - INFO -    [ACTION] Deleting query ID: 2808099...
+01:27:26 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:28 - INFO -    [DONE] Deleted 2808099.
+01:27:28 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:28 - INFO -    [ACTION] Deleting query ID: 2808098...
+01:27:28 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:30 - INFO -    [DONE] Deleted 2808098.
+01:27:30 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:30 - INFO -    [ACTION] Deleting query ID: 2808096...
+01:27:30 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:33 - INFO -    [DONE] Deleted 2808096.
+01:27:33 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:33 - INFO -    [ACTION] Deleting query ID: 2808095...
+01:27:33 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:35 - INFO -    [DONE] Deleted 2808095.
+01:27:35 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:35 - INFO -    [ACTION] Deleting query ID: 2808094...
+01:27:35 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:37 - INFO -    [DONE] Deleted 2808094.
+01:27:37 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:37 - INFO -    [ACTION] Deleting query ID: 2808092...
+01:27:37 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:39 - INFO -    [DONE] Deleted 2808092.
+01:27:39 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:39 - INFO -    [ACTION] Deleting query ID: 2808091...
+01:27:39 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:41 - INFO -    [DONE] Deleted 2808091.
+01:27:41 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:41 - INFO -    [ACTION] Deleting query ID: 2808090...
+01:27:41 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:43 - INFO -    [DONE] Deleted 2808090.
+01:27:43 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:43 - INFO -    [ACTION] Deleting query ID: 2808089...
+01:27:43 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:45 - INFO -    [DONE] Deleted 2808089.
+01:27:45 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:45 - INFO -    [ACTION] Deleting query ID: 2808088...
+01:27:45 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:47 - INFO -    [DONE] Deleted 2808088.
+01:27:47 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:47 - INFO -    [ACTION] Deleting query ID: 2808087...
+01:27:47 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:49 - INFO -    [DONE] Deleted 2808087.
+01:27:49 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:49 - INFO -    [ACTION] Deleting query ID: 2808086...
+01:27:49 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:51 - INFO -    [DONE] Deleted 2808086.
+01:27:51 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:51 - INFO -    [ACTION] Deleting query ID: 2808085...
+01:27:51 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:53 - INFO -    [DONE] Deleted 2808085.
+01:27:53 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:53 - INFO -    [ACTION] Deleting query ID: 2808084...
+01:27:53 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:55 - INFO -    [DONE] Deleted 2808084.
+01:27:55 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:55 - INFO -    [ACTION] Deleting query ID: 2808083...
+01:27:55 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:57 - INFO -    [DONE] Deleted 2808083.
+01:27:57 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:57 - INFO -    [ACTION] Deleting query ID: 2808082...
+01:27:57 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:27:59 - INFO -    [DONE] Deleted 2808082.
+01:27:59 - INFO - [DELETE] Found 20 items to delete on this page.
+01:27:59 - INFO -    [ACTION] Deleting query ID: 2808081...
+01:27:59 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:01 - INFO -    [DONE] Deleted 2808081.
+01:28:01 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:01 - INFO -    [ACTION] Deleting query ID: 2808080...
+01:28:01 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:03 - INFO -    [DONE] Deleted 2808080.
+01:28:03 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:03 - INFO -    [ACTION] Deleting query ID: 2808079...
+01:28:03 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:05 - INFO -    [DONE] Deleted 2808079.
+01:28:05 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:05 - INFO -    [ACTION] Deleting query ID: 2808078...
+01:28:05 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:07 - INFO -    [DONE] Deleted 2808078.
+01:28:07 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:07 - INFO -    [ACTION] Deleting query ID: 2808077...
+01:28:07 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:09 - INFO -    [DONE] Deleted 2808077.
+01:28:09 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:09 - INFO -    [ACTION] Deleting query ID: 2808076...
+01:28:09 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:11 - INFO -    [DONE] Deleted 2808076.
+01:28:11 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:11 - INFO -    [ACTION] Deleting query ID: 2808075...
+01:28:12 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:14 - INFO -    [DONE] Deleted 2808075.
+01:28:14 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:14 - INFO -    [ACTION] Deleting query ID: 2808074...
+01:28:14 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:16 - INFO -    [DONE] Deleted 2808074.
+01:28:16 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:16 - INFO -    [ACTION] Deleting query ID: 2808073...
+01:28:16 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:18 - INFO -    [DONE] Deleted 2808073.
+01:28:18 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:18 - INFO -    [ACTION] Deleting query ID: 2808072...
+01:28:18 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:20 - INFO -    [DONE] Deleted 2808072.
+01:28:20 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:20 - INFO -    [ACTION] Deleting query ID: 2808071...
+01:28:20 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:22 - INFO -    [DONE] Deleted 2808071.
+01:28:22 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:22 - INFO -    [ACTION] Deleting query ID: 2808070...
+01:28:22 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:24 - INFO -    [DONE] Deleted 2808070.
+01:28:24 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:24 - INFO -    [ACTION] Deleting query ID: 2808069...
+01:28:24 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:26 - INFO -    [DONE] Deleted 2808069.
+01:28:26 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:26 - INFO -    [ACTION] Deleting query ID: 2808068...
+01:28:26 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:28 - INFO -    [DONE] Deleted 2808068.
+01:28:28 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:28 - INFO -    [ACTION] Deleting query ID: 2808067...
+01:28:28 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:30 - INFO -    [DONE] Deleted 2808067.
+01:28:30 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:30 - INFO -    [ACTION] Deleting query ID: 2808065...
+01:28:30 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:32 - INFO -    [DONE] Deleted 2808065.
+01:28:32 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:32 - INFO -    [ACTION] Deleting query ID: 2808064...
+01:28:32 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:34 - INFO -    [DONE] Deleted 2808064.
+01:28:34 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:34 - INFO -    [ACTION] Deleting query ID: 2808063...
+01:28:34 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:36 - INFO -    [DONE] Deleted 2808063.
+01:28:36 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:36 - INFO -    [ACTION] Deleting query ID: 2808062...
+01:28:36 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:38 - INFO -    [DONE] Deleted 2808062.
+01:28:38 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:38 - INFO -    [ACTION] Deleting query ID: 2808060...
+01:28:38 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:40 - INFO -    [DONE] Deleted 2808060.
+01:28:40 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:40 - INFO -    [ACTION] Deleting query ID: 2808059...
+01:28:40 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:42 - INFO -    [DONE] Deleted 2808059.
+01:28:42 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:42 - INFO -    [ACTION] Deleting query ID: 2808058...
+01:28:42 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:44 - INFO -    [DONE] Deleted 2808058.
+01:28:44 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:44 - INFO -    [ACTION] Deleting query ID: 2808057...
+01:28:44 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:46 - INFO -    [DONE] Deleted 2808057.
+01:28:46 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:46 - INFO -    [ACTION] Deleting query ID: 2808056...
+01:28:46 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:48 - INFO -    [DONE] Deleted 2808056.
+01:28:48 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:48 - INFO -    [ACTION] Deleting query ID: 2808055...
+01:28:48 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:50 - INFO -    [DONE] Deleted 2808055.
+01:28:50 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:50 - INFO -    [ACTION] Deleting query ID: 2808054...
+01:28:50 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:52 - INFO -    [DONE] Deleted 2808054.
+01:28:52 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:52 - INFO -    [ACTION] Deleting query ID: 2808053...
+01:28:53 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:55 - INFO -    [DONE] Deleted 2808053.
+01:28:55 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:55 - INFO -    [ACTION] Deleting query ID: 2808052...
+01:28:55 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:57 - INFO -    [DONE] Deleted 2808052.
+01:28:57 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:57 - INFO -    [ACTION] Deleting query ID: 2808051...
+01:28:57 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:28:59 - INFO -    [DONE] Deleted 2808051.
+01:28:59 - INFO - [DELETE] Found 20 items to delete on this page.
+01:28:59 - INFO -    [ACTION] Deleting query ID: 2808050...
+01:28:59 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:01 - INFO -    [DONE] Deleted 2808050.
+01:29:01 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:01 - INFO -    [ACTION] Deleting query ID: 2808049...
+01:29:01 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:03 - INFO -    [DONE] Deleted 2808049.
+01:29:03 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:03 - INFO -    [ACTION] Deleting query ID: 2808048...
+01:29:03 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:05 - INFO -    [DONE] Deleted 2808048.
+01:29:05 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:05 - INFO -    [ACTION] Deleting query ID: 2808047...
+01:29:05 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:07 - INFO -    [DONE] Deleted 2808047.
+01:29:07 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:07 - INFO -    [ACTION] Deleting query ID: 2808046...
+01:29:07 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:09 - INFO -    [DONE] Deleted 2808046.
+01:29:09 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:09 - INFO -    [ACTION] Deleting query ID: 2808045...
+01:29:09 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:11 - INFO -    [DONE] Deleted 2808045.
+01:29:11 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:11 - INFO -    [ACTION] Deleting query ID: 2808043...
+01:29:11 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:13 - INFO -    [DONE] Deleted 2808043.
+01:29:13 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:13 - INFO -    [ACTION] Deleting query ID: 2808042...
+01:29:13 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:15 - INFO -    [DONE] Deleted 2808042.
+01:29:15 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:15 - INFO -    [ACTION] Deleting query ID: 2808041...
+01:29:15 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:17 - INFO -    [DONE] Deleted 2808041.
+01:29:17 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:17 - INFO -    [ACTION] Deleting query ID: 2808040...
+01:29:17 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:19 - INFO -    [DONE] Deleted 2808040.
+01:29:19 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:19 - INFO -    [ACTION] Deleting query ID: 2808039...
+01:29:19 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:21 - INFO -    [DONE] Deleted 2808039.
+01:29:21 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:21 - INFO -    [ACTION] Deleting query ID: 2808038...
+01:29:21 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:23 - INFO -    [DONE] Deleted 2808038.
+01:29:23 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:23 - INFO -    [ACTION] Deleting query ID: 2808037...
+01:29:23 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:25 - INFO -    [DONE] Deleted 2808037.
+01:29:25 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:25 - INFO -    [ACTION] Deleting query ID: 2808036...
+01:29:25 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:27 - INFO -    [DONE] Deleted 2808036.
+01:29:27 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:27 - INFO -    [ACTION] Deleting query ID: 2808034...
+01:29:27 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:29 - INFO -    [DONE] Deleted 2808034.
+01:29:29 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:29 - INFO -    [ACTION] Deleting query ID: 2808033...
+01:29:30 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:32 - INFO -    [DONE] Deleted 2808033.
+01:29:32 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:32 - INFO -    [ACTION] Deleting query ID: 2808032...
+01:29:32 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:34 - INFO -    [DONE] Deleted 2808032.
+01:29:34 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:34 - INFO -    [ACTION] Deleting query ID: 2808031...
+01:29:34 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:36 - INFO -    [DONE] Deleted 2808031.
+01:29:36 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:36 - INFO -    [ACTION] Deleting query ID: 2808030...
+01:29:36 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:38 - INFO -    [DONE] Deleted 2808030.
+01:29:38 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:38 - INFO -    [ACTION] Deleting query ID: 2808029...
+01:29:38 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:40 - INFO -    [DONE] Deleted 2808029.
+01:29:40 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:40 - INFO -    [ACTION] Deleting query ID: 2808028...
+01:29:40 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:42 - INFO -    [DONE] Deleted 2808028.
+01:29:42 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:42 - INFO -    [ACTION] Deleting query ID: 2808027...
+01:29:42 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:44 - INFO -    [DONE] Deleted 2808027.
+01:29:44 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:44 - INFO -    [ACTION] Deleting query ID: 2808026...
+01:29:44 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:46 - INFO -    [DONE] Deleted 2808026.
+01:29:46 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:46 - INFO -    [ACTION] Deleting query ID: 2808025...
+01:29:46 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:48 - INFO -    [DONE] Deleted 2808025.
+01:29:48 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:48 - INFO -    [ACTION] Deleting query ID: 2808024...
+01:29:48 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:50 - INFO -    [DONE] Deleted 2808024.
+01:29:50 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:50 - INFO -    [ACTION] Deleting query ID: 2808023...
+01:29:50 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:52 - INFO -    [DONE] Deleted 2808023.
+01:29:52 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:52 - INFO -    [ACTION] Deleting query ID: 2808022...
+01:29:52 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:54 - INFO -    [DONE] Deleted 2808022.
+01:29:54 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:54 - INFO -    [ACTION] Deleting query ID: 2808021...
+01:29:54 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
+01:29:56 - INFO -    [DONE] Deleted 2808021.
+01:29:56 - INFO - [DELETE] Found 20 items to delete on this page.
+01:29:56 - INFO -    [ACTION] Deleting query ID: 2808020...
+01:29:56 - INFO - [DIALOG] Handling dialog: 'Are you sure you want to Delete the selected Query' - Action: ACCEPT
