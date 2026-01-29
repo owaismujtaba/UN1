@@ -1,10 +1,11 @@
 # WITS Automation Configuration
 credentials:
-  email: "owaismujtaba@ugr.es"
+  #email: "owaismujtaba@ugr.es"
   #email: "owais.mujtaba123@gmail.com"
+  email: "documents.owais@gmail.com"
   password: "Abuji@2580"
-  query_name: ["Auto2018", "Auto2019", "Auto2020", "Auto2021", "Auto2022", "Auto2023", "Auto2024"]
-  #query_name: ["Auto2007", "Auto2008", "Auto2009", "Auto2010", "Auto2011", "Auto2012", "Auto2013", "Auto2014", "Auto2015", "Auto2016", "Auto2017", "Auto2018", "Auto2019", "Auto2020", "Auto2021", "Auto2022", "Auto2023", "Auto2024", "Auto2025"]
+  #query_name: ["Auto2018", "Auto2019", "Auto2020", "Auto2021", "Auto2022", "Auto2023", "Auto2024"]
+  query_name: ["Auto2007", "Auto2008", "Auto2009", "Auto2010", "Auto2011", "Auto2012", "Auto2013", "Auto2014", "Auto2015", "Auto2016", "Auto2017", "Auto2018", "Auto2019", "Auto2020", "Auto2021", "Auto2022", "Auto2023", "Auto2024", "Auto2025"]
 
 urls:
   login: "https://wits.worldbank.org/WITS/WITS/Restricted/Login.aspx"
@@ -12,12 +13,12 @@ urls:
 
 automation:
   browser: "chromium"
-  headless: false
+  headless: true
 
 
 workflow:
-  execute_send_query: false
-  execute_send_download_query: true
+  execute_send_query: true
+  execute_send_download_query: false
   execute_manage_suspended_queries:  false 
   execute_delete_queries: false
   execute_reprocess_suspended: false

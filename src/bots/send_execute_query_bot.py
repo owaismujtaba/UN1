@@ -209,14 +209,30 @@ class SendQueryBot:
         return undone_countries
 
     def _record_failure(self, query_name, key):
-        """Records a failed country to a file."""
+        """Records a failed country to a file without duplicating entries."""
+        output_dir = os.path.join(os.getcwd(), 'output', 'failed_items')
         try:
-            output_dir = os.path.join(os.getcwd(), 'output', 'failed_items')
             os.makedirs(output_dir, exist_ok=True)
             output_file = os.path.join(output_dir, f"{query_name}_failures.txt")
-            with open(output_file, 'a') as f:
-                f.write(f"{key}\n")
-        except: pass
+
+            # Load existing failures to avoid duplicate entries
+            existing = set()
+            if os.path.exists(output_file):
+                try:
+                    with open(output_file, 'r') as f:
+                        existing = set(line.strip() for line in f if line.strip())
+                except Exception:
+                    # If reading fails, proceed to attempt an append and log below
+                    existing = set()
+
+            if key not in existing:
+                with open(output_file, 'a') as f:
+                    f.write(f"{key}\n")
+                self.logger.info(f"Recorded failure {key} in {output_file}")
+            else:
+                self.logger.debug(f"{key} already present in {output_file}; skipping append.")
+        except Exception as e:
+            self.logger.exception(f"Failed to record failure for {key} in {output_file}: {e}")
 
     def _check_progress(self, current_count, last_count, stagnant_iters):
         """Updates stagnation counters and returns (is_stagnant, new_last_count, new_stagnant_iters)."""

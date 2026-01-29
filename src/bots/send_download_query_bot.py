@@ -300,16 +300,29 @@ class SendDownloadQueryBot:
             self.logger.error(f"   [MARKER] Failed to write success marker: {e}")
 
     def _record_failure(self, query_name, target_id):
-        """Writes the target ID to the failure marker file."""
+        """Writes the target ID to the failure marker file without duplicating entries."""
+        output_dir = os.path.join(os.getcwd(), 'output', 'undone_tasks')
         try:
-            output_dir = os.path.join(os.getcwd(), 'output', 'undone_tasks')
             os.makedirs(output_dir, exist_ok=True)
             output_file = os.path.join(output_dir, f"{query_name}_failed_downloads.txt")
-            with open(output_file, 'a') as f:
-                f.write(f"{target_id}\n")
-            self.logger.info(f"   [MARKER] Marked {target_id} as failed in {output_file}")
+
+            # Load existing failures to avoid duplicate entries
+            existing = set()
+            if os.path.exists(output_file):
+                try:
+                    with open(output_file, 'r') as f:
+                        existing = set(line.strip() for line in f if line.strip())
+                except Exception:
+                    existing = set()
+
+            if target_id not in existing:
+                with open(output_file, 'a') as f:
+                    f.write(f"{target_id}\n")
+                self.logger.info(f"   [MARKER] Marked {target_id} as failed in {output_file}")
+            else:
+                self.logger.debug(f"   [MARKER] {target_id} already present in {output_file}; skipping append.")
         except Exception as e:
-            self.logger.error(f"   [MARKER] Failed to write failure marker: {e}")
+            self.logger.exception(f"   [MARKER] Failed to write failure marker for {target_id} in {output_file}: {e}")
 
     def process_downloads(self, page):
         """Coorders the scanning and downloading of completed queries."""
